@@ -50,7 +50,9 @@ h1 {font-size: clamp(4.4rem,7.7vw,6.8rem); letter-spacing: -.048em; margin: .45r
 .bio p:not(.kicker) {font-size: clamp(1.055rem,1.35vw,1.19rem); line-height: 1.64; text-wrap: pretty}
 .bio p+p {margin-top: .8rem}
 .links,.foot-links,.data-links {flex-wrap: wrap; gap: .95rem 1.6rem; font-size: .95rem}
-.links {margin-top: 1.9rem}
+.email-notice {margin-top: 1.4rem; border-left: 3px solid #d77141; padding-left: .9rem; font-size: .945rem; line-height: 1.5}
+.email-notice a {text-decoration: underline}
+.links {margin-top: 1.05rem}
 .primary {gap: .62rem; background: #1e5094; color: #fff; padding: .69rem 1.18rem; border-radius: .5rem}
 .primary:hover {background: #153f76; text-decoration: none}
 .field {position: relative; aspect-ratio: 520/450}
@@ -124,7 +126,7 @@ footer p {font-size: .93rem; margin-top: .42rem}
   .wrap {width: 88%}
   .intro {grid-template-columns: 1fr; gap: 2rem; padding-block: 2.65rem 2.1rem}
   h1 {font-size: clamp(3.8rem,15vw,5.6rem); margin-bottom: 1rem}
-  .links {margin-top: 1.45rem; column-gap: 1rem}
+  .links {column-gap: 1rem}
   figure {width: min(100%,370px); margin: auto}
   figcaption {margin-top: .6rem; font-size: .69rem}
   .block,footer {padding-block: 2.65rem}
