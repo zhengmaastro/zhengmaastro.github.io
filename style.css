@@ -12,7 +12,7 @@
 }
 * {box-sizing: border-box}
 body {margin: 0; color: var(--ink); background: white; font: 1rem/1.65 var(--sans); -webkit-font-smoothing: antialiased}
-h1,h2,h3,p,figure,ul,ol {margin: 0}
+h1,h2,h3,p,ul,ol {margin: 0}
 ol,ul {list-style: none; padding: 0}
 p {color: var(--text)}
 h1,h2,h3 {font-family: var(--serif); font-weight: 400; line-height: 1.14; text-wrap: balance}
@@ -43,23 +43,17 @@ nav a:hover {text-decoration: underline; text-decoration-color: #d77141; text-un
 .cv {border: 1px solid #9db5d2; color: var(--blue); padding: .3rem .95rem; border-radius: .45rem; gap: .4rem}
 .cv svg,.primary svg {width: 1.15rem; height: 1.15rem}
 .cv:hover {background: var(--pale); border-color: var(--blue); text-decoration: none}
-.intro {display: grid; grid-template-columns: 1.1fr 1fr; gap: 5%; padding-block: clamp(2.8rem,4.4vw,4.6rem); align-items: center}
+.intro {display: grid; grid-template-columns: 44% 1fr; gap: 7%; padding-block: clamp(3rem,5.5vw,5.5rem); align-items: center}
 .kicker {color: var(--blue); text-transform: uppercase; letter-spacing: .18em; font-size: .8rem; font-weight: 650; display: flex; align-items: center; gap: .8rem}
 .kicker::before {content: ""; width: 2.4rem; height: 2px; background: #d77141}
-h1 {font-size: clamp(4.4rem,7.7vw,6.8rem); letter-spacing: -.048em; margin: .45rem 0 1.35rem -.047em; line-height: 1.06}
+h1 {font-size: clamp(4rem,7.7vw,6.8rem); letter-spacing: -.048em; margin: .45rem 0 1.35rem -.047em; line-height: 1.06}
 .bio p:not(.kicker) {font-size: clamp(1.055rem,1.35vw,1.19rem); line-height: 1.64; text-wrap: pretty}
-.bio p+p {margin-top: .8rem}
 .links,.foot-links,.data-links {flex-wrap: wrap; gap: .95rem 1.6rem; font-size: .95rem}
 .email-notice {margin-top: 1.4rem; border-left: 3px solid #d77141; padding-left: .9rem; font-size: .945rem; line-height: 1.5}
 .email-notice a {text-decoration: underline}
 .links {margin-top: 1.05rem}
 .primary {gap: .62rem; background: #1e5094; color: #fff; padding: .69rem 1.18rem; border-radius: .5rem}
 .primary:hover {background: #153f76; text-decoration: none}
-.field {position: relative; aspect-ratio: 520/450}
-.field img {position: absolute; width: 70%; height: auto; aspect-ratio: 1; object-fit: cover; inset: 50% auto auto 50%; transform: translate(-50%,-50%); border-radius: 50%}
-.scope {position: absolute; inset: 0; width: 100%; height: 100%}
-figcaption {text-align: center; margin-top: 1rem; font-size: .76rem; color: var(--muted)}
-figcaption span {margin-inline: .22rem}
 .tint {background: var(--pale); border-block: 1px solid #e0e9f3}
 .block {padding-block: clamp(3.5rem,5vw,5rem)}
 .questions {display: grid; grid-template-columns: repeat(3,1fr); margin-top: 2.5rem}
@@ -97,7 +91,7 @@ footer p {font-size: .93rem; margin-top: .42rem}
 @media(max-width:1050px) {
   .wrap {width: 90%}
   .bar {gap: 1.6rem}
-  .intro {gap: 2%}
+  .intro {gap: 5%}
   .links {column-gap: 1rem}
   .updates {gap: 5%}
   .questions {grid-template-columns: 1fr 1fr 1fr; gap: 4%}
@@ -109,7 +103,7 @@ footer p {font-size: .93rem; margin-top: .42rem}
   .bar {flex-wrap: wrap; justify-content: space-between; gap: 0; padding-top: .55rem}
   nav {width: 100%; order: 1; justify-content: space-between; gap: 0}
   nav a {padding-block: .65rem}
-  .intro {grid-template-columns: 1.2fr 1fr}
+  .intro {grid-template-columns: 1fr; gap: .85rem; max-width: 40rem}
   .links {font-size: .87rem; gap: .8rem}
   .primary {padding: .65rem .8rem; gap: .42rem}
   .questions,.updates {grid-template-columns: 1fr; gap: 2.8rem}
@@ -124,11 +118,9 @@ footer p {font-size: .93rem; margin-top: .42rem}
 }
 @media(max-width:720px) {
   .wrap {width: 88%}
-  .intro {grid-template-columns: 1fr; gap: 2rem; padding-block: 2.65rem 2.1rem}
+  .intro {padding-block: 2.65rem 2.1rem}
   h1 {font-size: clamp(3.8rem,15vw,5.6rem); margin-bottom: 1rem}
   .links {column-gap: 1rem}
-  figure {width: min(100%,370px); margin: auto}
-  figcaption {margin-top: .6rem; font-size: .69rem}
   .block,footer {padding-block: 2.65rem}
   .bar .brand {font-size: 1.3rem}
   nav a,.cv {font-size: clamp(.79rem,3.55vw,.95rem)}
