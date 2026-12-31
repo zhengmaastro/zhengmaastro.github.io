@@ -1,260 +1,212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Zheng Ma | Astrophysics</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <style>
-        body {
-            margin: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background:
-                linear-gradient(rgba(3, 9, 19, 0.78), rgba(3, 9, 19, 0.88)),
-                url("assets/jwst-first-deep-field.jpg") center / cover fixed;
-            color: #f2f5f8;
-            line-height: 1.6;
-        }
-
-        header {
-            background: rgba(3, 9, 19, 0.72);
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.16);
-            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.24);
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.5rem;
-        }
-
-        header p {
-            margin-top: 10px;
-            font-size: 1.1rem;
-            opacity: 0.85;
-        }
-
-        .eyebrow {
-            margin: 0 0 8px;
-            font-size: 0.78rem;
-            font-weight: 700;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: #7cc4ff;
-        }
-
-        main {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 30px;
-            background: rgba(5, 14, 27, 0.76);
-            border: 1px solid rgba(255, 255, 255, 0.18);
-            border-radius: 14px;
-            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.28);
-        }
-
-        section {
-            margin-bottom: 40px;
-        }
-
-        section h2 {
-            border-bottom: 2px solid rgba(181, 214, 245, 0.55);
-            padding-bottom: 8px;
-            margin-bottom: 15px;
-            font-size: 1.5rem;
-        }
-
-        .interests {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 12px;
-            padding: 0;
-            list-style: none;
-        }
-
-        .interests li {
-            padding: 14px 16px;
-            border-left: 3px solid #4ba4e8;
-            background: rgba(255, 255, 255, 0.93);
-            color: #17212c;
-        }
-
-        .papers {
-            padding-left: 1.25rem;
-        }
-
-        .papers li {
-            margin-bottom: 16px;
-        }
-
-        .paper-meta {
-            display: block;
-            color: #d2dce7;
-            font-size: 0.93rem;
-        }
-
-        .cv-link {
-            display: inline-block;
-            margin-top: 6px;
-            padding: 8px 13px;
-            border: 1px solid rgba(124, 196, 255, 0.72);
-            border-radius: 7px;
-            background: rgba(75, 164, 232, 0.16);
-            color: #bfe2ff;
-            font-weight: 650;
-        }
-
-        .cv-link:hover {
-            background: rgba(75, 164, 232, 0.28);
-        }
-
-        footer {
-            text-align: center;
-            padding: 30px 20px;
-            color: #e1e9f2;
-            font-size: 0.9rem;
-            text-shadow: 0 1px 3px #000;
-        }
-
-        .image-credit {
-            margin: 8px 0 0;
-            font-size: 0.75rem;
-            opacity: 0.82;
-        }
-
-        a {
-            color: #0066cc;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        @media (max-width: 640px) {
-            main {
-                margin: 24px 14px;
-                padding: 22px;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Zheng Ma | Astrophysics at the University of Arizona</title>
+  <meta name="description" content="Zheng Ma studies early black hole growth, little red dots and AGN environments with JWST and Roman at Steward Observatory, University of Arizona.">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://zhengmaastro.github.io/">
+  <link rel="icon" href="assets/star.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+  <defs>
+    <path id="spark" d="M0-13Q1-1 10 0Q1 1 0 13Q-1 1-10 0Q-1-1 0-13Z"/>
+    <path id="arrow" d="M5 15 15 5M5 5h10v10" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    <path id="mail" d="M2 4h20v16H2ZM2 5l10 8L22 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+  </defs>
+</svg>
 <header>
-    <p class="eyebrow">Astrophysics</p>
-    <h1>Zheng Ma</h1>
-    <p>Graduate Student · University of Arizona</p>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/star.svg" alt="" width="40" height="40">Zheng Ma</a>
+    <nav aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#papers">Publications</a>
+      <a href="#talks">Talks</a>
+      <a href="#press">Press</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="cv" href="assets/Zheng_Ma_CV.pdf" aria-label="View CV (PDF)">CV <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
 </header>
 
-<main>
-    <section>
-        <h2>About</h2>
-        <p>
-            I am a graduate student at the University of Arizona since 2022, where I have worked with Dr. Eiichi
-            Egami. I study galaxies and accreting supermassive black holes in the early universe, and I am a member of
-            the JWST Advanced Deep Extragalactic Survey (JADES) collaboration. My work uses JWST imaging and
-            spectroscopy data to study the coevolution of galaxies and supermassive black holes in the early universe.
-        </p>
-        <p><a class="cv-link" href="assets/Zheng_Ma_CV.pdf" target="_blank" rel="noopener">View my CV (PDF)</a></p>
-    </section>
+<main id="main">
+  <section class="wrap intro" aria-labelledby="name">
+    <div class="bio">
+      <p class="kicker">Astrophysics</p>
+      <h1 id="name">Zheng Ma</h1>
+      <p>I’m a Ph.D. student in Physics at the <strong>University of Arizona</strong>. I work with Eiichi Egami at Steward Observatory.</p>
+      <p>I study how supermassive black holes and their host galaxies grow together in the early universe. I use imaging and spectroscopy from JWST and the Nancy Grace Roman Space Telescope.</p>
+      <div class="links">
+        <a class="primary" href="mailto:mazh@arizona.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mail"/></svg>mazh@arizona.edu</a>
+        <a class="out" href="https://orcid.org/0009-0003-5402-4809">ORCID</a>
+        <a class="out" href="https://github.com/zhengmaastro">GitHub</a>
+      </div>
+    </div>
+    <figure>
+      <div class="field">
+        <img src="assets/jwst-first-deep-field.jpg" width="1920" height="1200" fetchpriority="high" alt="Distant galaxies and curved arcs of light in Webb’s First Deep Field">
+        <svg class="scope" viewBox="-260 -225 520 450" aria-hidden="true">
+          <g fill="none" stroke="#8ea9c8">
+            <circle r="194" stroke-width=".9"/>
+            <circle r="207" stroke-dasharray="1 5.5" stroke-width="4"/>
+            <path d="M-219 0h32M187 0h32M0-219v32M0 187v32"/>
+            <g transform="rotate(-27)">
+              <path d="M-182-52C-337-14-252 82 0 82S337-14 182-52" stroke="#7396bd"/>
+              <path d="M-182-52C-337-14-252 82 0 82S337-14 182-52" stroke="white" stroke-width="1.2" stroke-dasharray="0 167 275 500"/>
+              <circle cx="-219" cy="43" r="6" fill="#d97e48" stroke="white"/>
+            </g>
+          </g>
+          <g fill="#235394">
+            <use href="#spark" x="-169" y="-146"/><use href="#spark" transform="translate(179 141) scale(1.25)"/>
+            <circle cx="-194" cy="-95" r="2.6"/><circle cx="228" cy="27" r="2.5"/>
+            <circle cx="102" cy="-165" r="4"/><circle cx="-76" cy="179" r="3"/>
+          </g>
+          <g fill="#d9763f">
+            <use href="#spark" transform="translate(196 -148) scale(.8)"/>
+            <use href="#spark" transform="translate(-199 137) scale(.7)"/>
+            <circle cx="-143" cy="-159" r="3"/><circle cx="193" cy="114" r="2.4"/>
+          </g>
+        </svg>
+      </div>
+      <figcaption>Webb’s First Deep Field <span>·</span> NASA, ESA, CSA, STScI</figcaption>
+    </figure>
+  </section>
 
-    <section>
-        <h2>Research</h2>
-        <ul class="interests">
-            <li><strong>High-redshift galaxies and AGN</strong><br>Tracing galaxy assembly and black-hole growth across cosmic time.</li>
-            <li><strong>JWST imaging and spectroscopy</strong><br>Using NIRCam and NIRSpec observations to study faint, distant sources.</li>
-            <li><strong>AGN–host decomposition</strong><br>Separating unresolved nuclear light from host-galaxy emission with PSF and Sérsic modelling.</li>
-            <li><strong>Black-hole–galaxy coevolution</strong><br>Testing the connection between supermassive black holes and their host galaxies in the early universe.</li>
+  <section id="research" class="tint">
+    <div class="wrap block">
+      <h2>Research interests</h2>
+      <div class="questions">
+        <article>
+          <svg class="art" viewBox="0 0 100 70" aria-hidden="true">
+            <g transform="rotate(-23 48 36)" fill="none" stroke="currentColor">
+              <ellipse cx="48" cy="36" rx="46" ry="15" stroke-dasharray="1 3" stroke-width="2"/>
+              <ellipse cx="48" cy="36" rx="38" ry="11"/>
+              <ellipse cx="48" cy="36" rx="30" ry="7"/>
+              <circle cx="48" cy="36" r="12" fill="#f3f7fc" stroke-width="1.5"/>
+              <circle cx="48" cy="36" r="8.5" fill="currentColor"/>
+              <path d="M10 36q2 11 38 11T86 36" stroke="#dc7442" stroke-width="2"/>
+            </g>
+            <use href="#spark" transform="translate(20 13) scale(.65)" fill="#d76e40"/>
+            <use href="#spark" transform="translate(83 51) scale(.43)" fill="currentColor"/>
+          </svg>
+          <h3>Did early black holes outgrow their hosts?</h3>
+          <p>In little red dots (LRDs), light from an active galactic nucleus (AGN) can hide the host galaxy. I use JWST images to separate the two components and compare the black hole mass with the stellar mass of the host.</p>
+          <a class="out" href="https://arxiv.org/abs/2601.15962">Undermassive hosts</a>
+        </article>
+        <article>
+          <svg class="art" viewBox="0 0 100 70" aria-hidden="true">
+            <defs>
+              <radialGradient id="red"><stop stop-color="#b02929"/><stop offset=".35" stop-color="#dd4c36"/><stop offset=".7" stop-color="#fba56b" stop-opacity=".45"/><stop offset="1" stop-color="#ffc89f" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="47" cy="35" r="29" fill="url(#red)"/>
+            <g fill="none" stroke="currentColor">
+              <circle cx="47" cy="35" r="30" stroke-width="1.6" stroke-dasharray="1 4"/>
+              <path d="M47 1v16m0 36v16M12 35h17m36 0h17M24 12l11 11m24 24 11 11M24 58l11-11m24-24 11-11"/>
+            </g>
+            <use href="#spark" transform="translate(47 35) scale(.62)" fill="#fff8da"/>
+            <use href="#spark" transform="translate(84 14) scale(.52)" fill="currentColor"/>
+            <circle cx="11" cy="50" r="2" fill="#d76e40"/>
+          </svg>
+          <h3>Where did the little red dots go?</h3>
+          <p>I study whether some LRDs emerge as quasars. In the Hatchling, we see a quasar through dense gas and dust. Its spectrum shows signs of outflows that may be clearing material away from the nucleus.</p>
+          <a class="out" href="https://arxiv.org/abs/2607.22966">The Hatchling</a>
+        </article>
+        <article>
+          <svg class="art" viewBox="0 0 100 70" aria-hidden="true">
+            <g fill="none" stroke="currentColor">
+              <path d="m6 41 13-23 22 6 19-16 19 13 13 26-24 9-17-16-18 21-27-20 35-17 10 16 28-19-11 35-35 5-14-43m22 6 38-3M60 8l-9 32-45 1" opacity=".58"/>
+              <circle cx="51" cy="40" r="14" stroke-dasharray="1 3" stroke-width="2"/>
+            </g>
+            <g fill="currentColor">
+              <circle cx="6" cy="41" r="2.3"/><circle cx="19" cy="18" r="3.2"/><circle cx="41" cy="24" r="4"/><circle cx="60" cy="8" r="2.6"/><circle cx="33" cy="61" r="3"/><circle cx="68" cy="56" r="3.4"/><circle cx="92" cy="47" r="2"/>
+            </g>
+            <circle cx="79" cy="21" r="4.3" fill="#da7745"/>
+            <use href="#spark" transform="translate(51 40) scale(.95)" fill="#da6737"/>
+          </svg>
+          <h3>Are AGN more common in dense environments?</h3>
+          <p>I use Roman spectroscopy to map galaxies in assembling clusters. In a protocluster at <i>z</i>&nbsp;=&nbsp;1.41, we find a higher fraction of broad-line AGN than in the matched field sample, although the difference is not statistically significant.</p>
+          <a class="out" href="https://arxiv.org/abs/2612.37915">RomanXYZ IV</a>
+        </article>
+      </div>
+      <p class="collabs">I’m a member of the JADES, SAPPHIRES, CONGRESS, and DIVER collaborations.</p>
+    </div>
+  </section>
+
+  <section class="wrap block" id="papers">
+    <div class="section-head">
+      <h2>Selected publications</h2>
+      <a class="out" href="assets/Zheng_Ma_CV.pdf#page=2">Publication list in CV</a>
+    </div>
+    <ol class="papers">
+      <li><a href="https://arxiv.org/abs/2612.37915">
+        <span>Dec 2026</span>
+        <div>RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy
+          <small>Ma et al. &nbsp;·&nbsp; arXiv:2612.37915</small></div>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg>
+      </a></li>
+      <li><a href="https://arxiv.org/abs/2611.03801">
+        <span>Nov 2026</span>
+        <div>Lyα in Compact Broad-Line Emitters, Including Little Red Dots, Is More Closely Linked to the Host Galaxy than to the Broad-Line Nucleus
+          <small>Zhu, Ma et al. &nbsp;·&nbsp; Equal contribution &nbsp;·&nbsp; arXiv:2611.03801</small></div>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg>
+      </a></li>
+      <li><a href="https://arxiv.org/abs/2607.22966">
+        <span>Jul 2026</span>
+        <div>A quasar hatching from a buried red phase at <i>z</i> = 3.7
+          <small>Ma et al. &nbsp;·&nbsp; arXiv:2607.22966</small></div>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg>
+      </a></li>
+      <li><a href="https://arxiv.org/abs/2601.15962">
+        <span>Jan 2026</span>
+        <div>Undermassive Hosts of <i>z</i> = 4–6 AGN from JWST/NIRCam Image Decomposition with CONGRESS, FRESCO, and JADES
+          <small>Ma et al. &nbsp;·&nbsp; arXiv:2601.15962</small></div>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg>
+      </a></li>
+    </ol>
+    <div class="data-links">
+      <strong>Supplementary figures</strong>
+      <a class="out" href="agn_host_decomposition/Decomposition_result_all_targets.pdf">Image decomposition (PDF)</a>
+      <a class="out" href="agn_host_decomposition/SED_fitting_all_targets.pdf">SED fitting (PDF)</a>
+    </div>
+  </section>
+  <div class="tint">
+    <div class="wrap block updates">
+      <section id="talks">
+        <h2>Talks &amp; posters</h2>
+        <ul>
+          <li><span>Jan 2027</span><div>249th American Astronomical Society Meeting<small>Scheduled talk · Salt Lake City, UT</small></div></li>
+          <li><span>Nov 2026</span><div>NOIRLab FLASH Talk<small>Little red dots · Tucson, AZ</small></div></li>
+          <li><span>Mar 2026</span><div>Tokyo JWST Conference 2026<small>Contributed talk · Tokyo, Japan</small></div></li>
+          <li><span>Jan 2026</span><div>247th American Astronomical Society Meeting<small>Poster · Phoenix, AZ</small></div></li>
+          <li><span>Jan 2025</span><div>JADES Collaboration Meeting<small>Talk · University of California, Santa Cruz</small></div></li>
         </ul>
-    </section>
-
-    <section>
-        <h2>Publications</h2>
-        <ol class="papers">
-            <li>
-                <a href="https://arxiv.org/abs/2607.22966">A quasar hatching from a buried red phase at <em>z</em> = 3.7</a>
-                <span class="paper-meta">Zheng Ma et al. (2026) · submitted</span>
-            </li>
-            <li>
-                <a href="https://arxiv.org/abs/2601.15962">Undermassive Hosts of <em>z</em> = 4–6 AGN from JWST/NIRCam Image Decomposition with CONGRESS, FRESCO, and JADES</a>
-                <span class="paper-meta">Zheng Ma et al. (2026) · submitted to <em>The Astrophysical Journal</em></span>
-            </li>
-        </ol>
-    </section>
-
-    <section>
-        <h2>Talks &amp; News</h2>
-
-        <h3>Presentations</h3>
-        <ul class="papers">
-            <li>
-                <strong>Upcoming Talk</strong> · NOIRLab FLASH Talk
-                <span class="paper-meta">
-                    Tucson, Arizona · November 2026
-                </span>
-            </li>
-
-            <li>
-                <strong>Contributed Talk</strong> · Tokyo JWST Conference 2026
-                <span class="paper-meta">
-                    Towards the Full Bloom of First Star, Galaxy, and Black Hole Formation Exploration · Tokyo, Japan · March 2026
-                </span>
-            </li>
-
-            <li>
-                <strong>Poster</strong> ·
-                247th Meeting of the American Astronomical Society
-                <span class="paper-meta">
-                    Phoenix, Arizona · January 2026
-                </span>
-            </li>
-
-            <li>
-                <strong>Talk</strong> · JADES Collaboration Meeting
-                <span class="paper-meta">
-                    University of California, Santa Cruz · January 2025
-                </span>
-            </li>
+      </section>
+      <section id="press">
+        <h2>Press</h2>
+        <ul>
+          <li><div><span>Universe Lost · August 2026</span><a class="out" href="https://universelost.com/2026/08/08/astronomers-spot-a-cosmic-hatchling-quasar-shedding-its-dusty-cocoon/">Astronomers Spot a Cosmic ‘Hatchling’ Quasar Shedding Its Dusty Cocoon</a></div></li>
+          <li><div><span>Phys.org · August 2026</span><a class="out" href="https://phys.org/news/2026-08-astronomers-hatchling-quasar-dusty-cocoon.html">Astronomers catch ‘Hatchling’ quasar breaking out of its dusty cocoon</a></div></li>
         </ul>
-
-        <h3>News</h3>
-        <ul class="papers">
-            <li>
-                <a href="https://phys.org/news/2026-08-astronomers-hatchling-quasar-dusty-cocoon.html">
-                    Astronomers catch 'Hatchling' quasar breaking out of its dusty cocoon
-                </a>
-                <span class="paper-meta">
-                    Phys.org · August 2026
-                </span>
-            </li>
-
-            <li>
-                <a href="https://casrai.org/news/hatchling-quasar-caught-mid-transition">
-                    Astronomers Catch a Quasar Called 'the Hatchling' Mid-Transition
-                </a>
-                <span class="paper-meta">
-                    CASRAI · August 2026
-                </span>
-            </li>
-        </ul>
-    </section>
-
-    <section>
-        <h2>Contact</h2>
-        <p>
-            Email: <a href="mailto:mazh@arizona.edu">mazh@arizona.edu</a><br>
-            GitHub: <a href="https://github.com/zhengmaastro">github.com/zhengmaastro</a>
-        </p>
-    </section>
+      </section>
+    </div>
+  </div>
 </main>
-
-<footer>
-    © 2026 Zheng Ma
-    <p class="image-credit">Background: Webb’s First Deep Field — NASA, ESA, CSA, STScI</p>
+<footer class="wrap" id="contact">
+  <div>
+    <h2>Contact</h2>
+    <a href="mailto:mazh@arizona.edu">mazh@arizona.edu</a>
+    <p>Department of Physics and Steward Observatory<br>University of Arizona · Tucson, AZ</p>
+  </div>
+  <div class="foot-links">
+    <a class="out" href="assets/Zheng_Ma_CV.pdf">CV (PDF)</a>
+    <a class="out" href="https://orcid.org/0009-0003-5402-4809">ORCID</a>
+    <a class="out" href="https://github.com/zhengmaastro">GitHub</a>
+    <a href="#top">Back to top ↑</a>
+  </div>
 </footer>
-
 </body>
 </html>

@@ -1,0 +1,84 @@
+% Public CV. Run pdflatex -jobname=Zheng_Ma_CV _source/cv.tex and copy the PDF to assets/.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.8in,top=.78in,bottom=.78in,footskip=26pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,enumitem,titlesec,tabularx,xcolor,fancyhdr}
+\definecolor{navy}{HTML}{172C48}
+\definecolor{blue}{HTML}{215D93}
+\usepackage[colorlinks,urlcolor=blue,pdftitle={Zheng Ma | Curriculum Vitae},pdfauthor={Zheng Ma}]{hyperref}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\sffamily\color{blue}Zheng Ma \enspace / \enspace Curriculum Vitae}
+\fancyfoot[R]{\small\sffamily December 2026 \quad \thepage}
+\setlength{\parindent}{0pt}
+\raggedright
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[\vspace{2pt}\color{blue!45}\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\newcommand{\rowentry}[2]{\par\begin{tabularx}{\linewidth}{@{}X r@{}}#1 & {\small\sffamily\color{blue}#2}\end{tabularx}\par}
+\newcommand{\paper}[3]{\item #1. \href{#2}{#3}}
+\newcommand{\arxiv}[3]{\paper{#1}{https://arxiv.org/abs/#2}{#3}}
+\newcommand{\me}{\textbf{Ma, Z.}}
+\begin{document}
+\color{navy}
+{\fontsize{28}{30}\selectfont\bfseries Zheng Ma}\hfill\href{https://zhengmaastro.github.io/}{zhengmaastro.github.io}\\[4pt]
+Department of Physics and Steward Observatory, University of Arizona, Tucson, AZ\\[2pt]
+\href{mailto:mazh@arizona.edu}{mazh@arizona.edu}\quad $\vert$ \quad\href{https://orcid.org/0009-0003-5402-4809}{ORCID 0009-0003-5402-4809}
+\section*{Research Interests}
+Early black hole and host galaxy growth, the evolution of little red dots, and the environments of active galactic nuclei (AGN).
+\section*{Education}
+\rowentry{\textbf{Ph.D. in Physics}, University of Arizona}{2022--present}
+Advisor: Eiichi Egami. Expected graduation: July 2027.\par\vspace{4pt}
+\rowentry{\textbf{M.Sc. in Physics}, University of Copenhagen}{2018--2021}
+Advisors: Subodh Patil and Emil Bjerrum-Bohr\\
+Thesis: \textit{Gravitational Waves and Quasinormal Modes of Black Holes}\par\vspace{4pt}
+\rowentry{\textbf{B.Sc. in Physics}, Nanjing University}{2014--2018}
+Advisor: Zuowei Liu\\
+Thesis: \textit{The Lithium-7 Problem in Big Bang Nucleosynthesis}
+\section*{Observing Programs}
+\textbf{James Webb Space Telescope} \hfill Co-Investigator, PI: Eiichi Egami\\[2pt]
+GO-6434 (SAPPHIRES) --- Slitless Areal Pure-Parallel High-Redshift Emission Survey\\
+GO-3577 (CONGRESS) --- Complete NIRCam Grism Redshift Survey\par\vspace{5pt}
+\textbf{Nancy Grace Roman Space Telescope} \hfill Co-Investigator, PI: Yongda Zhu\\[2pt]
+19005 --- Establishing the Post-Reionization Ly$\alpha$ Transmission--Environment Baseline\\
+19049 --- From Environment to Assembly: Roman Spatially Resolved Stellar Mass and SFH Maps
+\section*{Collaborations}
+Member of JADES, SAPPHIRES, CONGRESS, and DIVER.
+\section*{Selected Talks and Presentations}
+\rowentry{\textbf{249th AAS Meeting}, Salt Lake City, UT (scheduled talk)}{Jan 2027}
+\rowentry{\textbf{NOIRLab FLASH Talk}, Tucson, AZ}{Nov 2026}
+\rowentry{\textbf{JWST 2026 Conference}, Tokyo, Japan (contributed talk)}{Mar 2026}
+\rowentry{\textbf{247th AAS Meeting}, Phoenix, AZ (poster)}{Jan 2026}
+\rowentry{\textbf{JADES Collaboration Meeting}, Santa Cruz, CA (talk)}{Jan 2025}
+\section*{Press Coverage}
+\rowentry{\textit{Universe Lost} --- \href{https://universelost.com/2026/08/08/astronomers-spot-a-cosmic-hatchling-quasar-shedding-its-dusty-cocoon/}{Astronomers Spot a Cosmic `Hatchling' Quasar Shedding Its Dusty Cocoon}}{Aug 2026}
+\rowentry{\textit{Phys.org} --- \href{https://phys.org/news/2026-08-astronomers-hatchling-quasar-dusty-cocoon.html}{Astronomers catch `Hatchling' quasar breaking out of its dusty cocoon}}{Aug 2026}
+\section*{Teaching Experience}
+\rowentry{\textbf{University of Arizona}, Department of Physics}{Fall 2022--Spring 2023}
+Teaching assistant for Introductory Physics I and II, Electricity and Magnetism I and II, and Nuclear and Particle Physics. Held weekly undergraduate physics consultations.
+\newpage
+{\LARGE\bfseries Publications}\hfill {\small\sffamily Paper titles link to arXiv or the journal.}
+\section*{First- and Co-First-Author Papers}
+\setlist[enumerate]{leftmargin=1.6em,topsep=2pt,itemsep=5pt,parsep=0pt,label=\textcolor{blue}{\arabic*.}}
+\begin{enumerate}
+\arxiv{\me\ et al. (2026)}{2612.37915}{RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy.}
+\arxiv{Zhu, Y.\ and \me\ et al. (2026), equal contribution}{2611.03801}{Ly$\alpha$ in Compact Broad-Line Emitters, Including Little Red Dots, Is More Closely Linked to the Host Galaxy than to the Broad-Line Nucleus.}
+\arxiv{\me\ et al. (2026)}{2607.22966}{A quasar hatching from a buried red phase at $z=3.7$.}
+\arxiv{\me\ et al. (2026)}{2601.15962}{Undermassive Hosts of $z=4$--$6$ AGN from JWST/NIRCam Image Decomposition with CONGRESS, FRESCO, and JADES.}
+\end{enumerate}
+\section*{Co-Authored Papers}
+\begin{enumerate}[resume]
+\paper{Zhu, Y., et al. (2026)}{https://arxiv.org/abs/2612.27364}{RomanXYZ I. Galaxies and the Cosmic Web at Cosmic Noon from Roman Commissioning Grism Spectroscopy.}
+\paper{Liu, Y., et al. (2026)}{https://arxiv.org/abs/2612.27363}{RomanXYZ II: The Discovery of a $z\sim1$ LRD from the Roman Space Telescope Commissioning Data.}
+\paper{Zhu, Y., et al. (2026)}{https://doi.org/10.1038/s41550-026-02988-2}{Early Metal-Enriched Baryon Cycling Before the Midpoint of Cosmic Reionization.} \textit{Nature Astronomy}.
+\paper{Zhu, Y., et al. (2026)}{https://arxiv.org/abs/2608.19311}{Low Ly$\alpha$ Visibility in Galaxy Overdensities: Reionization Topology and Neutral-Fraction Ceilings from DIVER over $4.8<z<11$.}
+\paper{Zhu, Y., et al. (2026)}{https://arxiv.org/abs/2607.23020}{PhotoIFU: NIRCam as a Photometric Integral Field Unit for Mapping Feedback in Galaxies.}
+\paper{Juodžbalis, I., et al. (2026)}{https://arxiv.org/abs/2607.19057}{An (In)complete NIRSpec Census of Balmer Absorption in Type~1 AGN: Radiation-Driven Outflows in Little Red Dots, Quasars and Variable Stars.}
+\paper{Rinaldi, P., et al. (2026)}{https://arxiv.org/abs/2604.07138}{The Way We Tally Becomes the Tale: The Impact of Selection Strategies on the Inferred Evolution of Little Red Dots Across Cosmic Time.}
+\paper{Zhu, Y., et al. (2026)}{https://doi.org/10.3847/1538-4357/ae50f1}{Clumps in High-Redshift Galaxies: Mass Scaling and Radial Trends from JADES.} \textit{ApJ}, 1000, 303.
+\paper{Zhu, Y., et al. (2025)}{https://arxiv.org/abs/2509.00153}{Quasar Radiative Feedback May Suppress Galaxy Growth on Intergalactic Scales at $z=6.3$.} \textit{ApJL}, 995, L5.
+\paper{Zhang, J., et al. (2026)}{https://arxiv.org/abs/2505.02895}{Abundant Population of Broad H$\alpha$ Emitters in the GOODS-N Field Revealed by CONGRESS, FRESCO, and JADES.} \textit{ApJ}, 997, 250.
+\paper{Sun, F., et al. (2025)}{https://arxiv.org/abs/2503.15587}{Slitless Areal Pure-Parallel High-Redshift Emission Survey (SAPPHIRES): Early Data Release of Deep JWST/NIRCam Images and Spectra in the MACS J0416 Parallel Field.}
+\paper{Fujimoto, S., et al. (2025)}{https://doi.org/10.1038/s41550-025-02592-w}{Primordial Rotating Disk Composed of at Least 15 Dense Star-Forming Clumps at Cosmic Dawn.} \textit{Nature Astronomy}, 9, 1553--1567.
+\end{enumerate}
+\section*{In Preparation}
+\me\ et al. \textit{Infrared Variability of Little Red Dots.}
+\end{document}
